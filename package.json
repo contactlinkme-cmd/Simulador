@@ -1,0 +1,18 @@
+{
+  "name": "motor-micro-sociedade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motor de simulação social determinístico: cidades gêmeas, placebo e dados reais",
+  "type": "module",
+  "scripts": {
+    "simular": "tsx src/cli/simular.ts",
+    "simular-cidade": "tsx src/cli/simularCidade.ts",
+    "simular-governo": "tsx src/cli/simularGoverno.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,13 @@
+# dependências
+node_modules/
+
+# saída das simulações (replays e resumos)
+saida/
+
+# cenários: o experimento é conteúdo; escreva o seu (veja cenarios/LEIAME.md)
+cenarios/*.json
+
+# ambiente
+.env
+.env.local
+*.key
